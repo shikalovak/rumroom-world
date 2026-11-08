@@ -1,5 +1,6 @@
 ---
-// Cookieless on-site analytics (Umami Cloud).
+// Cookieless on-site analytics (self-hosted Umami on Vercel + Supabase,
+// https://umami-shikalova.vercel.app; moved off Umami Cloud on 2026-11-08).
 //
 // Production deploys only. Guarded on VERCEL_ENV, not import.meta.env.PROD,
 // which is also true for preview builds — preview traffic would otherwise land
@@ -11,7 +12,7 @@
 // Umami rather than GA4: no cookies means no EU consent banner (the France
 // cluster targets EU readers), ~2KB instead of ~134KB gzip, and a REST API we
 // can pull weekly reports from. Rationale in 05-analytics-options.md.
-const WEBSITE_ID = '209e3a85-79fc-4d37-b00a-ecdd808a5fee';
+const WEBSITE_ID = '6a29c3ec-e7d3-4ed6-8142-34f988a8f751';
 const isProduction = process.env.VERCEL_ENV === 'production';
 ---
 
@@ -20,7 +21,7 @@ const isProduction = process.env.VERCEL_ENV === 'production';
     <script
       defer
       is:inline
-      src="https://cloud.umami.is/script.js"
+      src="https://umami-shikalova.vercel.app/script.js"
       data-website-id={WEBSITE_ID}
     />
   )
