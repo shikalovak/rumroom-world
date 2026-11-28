@@ -18,7 +18,7 @@ cluster: france/activities
 affiliates: [booking, wise]
 ---
 
-Bordeaux is one of the best reasons to build a [France](/france/) itinerary around wine instead of just landmarks. Bordeaux wine country has two distinct personalities. **Medoc** is the old-money aristocrat — grand châteaux, formal tastings, row after row of classified vineyards stretching to the horizon. **Saint-Emilion** is the charming medieval village where wine happens to be excellent, with steep cobbled streets, smaller producers, and a vibe that feels less like an exam and more like a conversation over lunch.
+Bordeaux is one of the best reasons to build a [France](/pillars/france/) itinerary around wine instead of just landmarks. Bordeaux wine country has two distinct personalities. **Medoc** is the old-money aristocrat — grand châteaux, formal tastings, row after row of classified vineyards stretching to the horizon. **Saint-Emilion** is the charming medieval village where wine happens to be excellent, with steep cobbled streets, smaller producers, and a vibe that feels less like an exam and more like a conversation over lunch.
 
 Most travelers pick one or try to squeeze both into a day, which tends to feel more like a wine-adjacent bus ride than an actual visit.
 

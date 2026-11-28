@@ -124,4 +124,4 @@ One practical note: bring a light layer for evenings. Meals by the water after s
 
 ---
 
-Want to build a longer France trip? Check out the [2-week France itinerary](/france/france-2-week-itinerary/) or [5 days in Provence](/france/provence-5-days/). More France guides are in the [France travel section](/france/).
+Want to build a longer France trip? Check out the [2-week France itinerary](/france/france-2-week-itinerary/) or [5 days in Provence](/france/provence-5-days/). More France guides are in the [France travel section](/pillars/france/).

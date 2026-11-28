@@ -169,6 +169,6 @@ Two weeks is not a long time. Packing it with eight cities in fourteen days mean
 
 The TGV network makes this kind of pace possible. The trains are fast enough that you're never stuck for long, but not so fast that the country blurs by — board in Paris, and a couple of hours later you're in Lyon.
 
-See the full [France travel guide](/france/) for more regional breakdowns, and check out [Provence in 5 days](/france/provence-5-days/) if you want to extend that leg, or [the Côte d'Azur off-season](/france/french-riviera-off-season/) if you're traveling in spring or fall instead.
+See the full [France travel guide](/pillars/france/) for more regional breakdowns, and check out [Provence in 5 days](/france/provence-5-days/) if you want to extend that leg, or [the Côte d'Azur off-season](/france/french-riviera-off-season/) if you're traveling in spring or fall instead.
 
 **Ready to book?** Start with [Booking.com](https://www.booking.com/searchresults.html?ss=France) for hotels, [SNCF Connect](https://www.sncf-connect.com/) for trains (book 10–12 weeks out if possible), and set up a [Wise card](https://wise.com/invite/irhc/kseniias372) plus an [Airalo eSIM](https://airalo.tpm.li/4rMthhOs) before you leave home.

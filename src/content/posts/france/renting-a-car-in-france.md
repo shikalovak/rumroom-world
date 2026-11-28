@@ -266,6 +266,6 @@ A: It depends on time and interests. For wine and villages, [Provence for 5 days
 
 ## More France Resources
 
-- [France Travel Guide: Where to Go](/france/)
+- [France Travel Guide: Where to Go](/pillars/france/)
 - [Provence in 5 Days: Villages, Wine & Lavender](/france/provence-5-days/)
 - [Bordeaux Wine Tours: Costs & What's Actually Worth It](/france/bordeaux-wine-tours/)

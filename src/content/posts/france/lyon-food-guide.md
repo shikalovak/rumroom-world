@@ -155,4 +155,4 @@ Lyon stands apart from Paris and the usual French tourist circuit by being food-
 
 ---
 
-**Ready to go?** Check out the full [France travel guide](/france/) for what else Lyon and the surrounding region have to offer, from [the best cafés for working in Lyon](/france/lyon-cafes-working/) if you're planning a longer stay, to [the 10 best French cities beyond Paris](/france/10-best-cities-beyond-paris/) for your next trip.
+**Ready to go?** Check out the full [France travel guide](/pillars/france/) for what else Lyon and the surrounding region have to offer, from [the best cafés for working in Lyon](/france/lyon-cafes-working/) if you're planning a longer stay, to [the 10 best French cities beyond Paris](/france/10-best-cities-beyond-paris/) for your next trip.

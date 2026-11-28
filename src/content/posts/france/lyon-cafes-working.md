@@ -155,4 +155,4 @@ Lyon tends to work best for people who aren't trying to be "digital nomads" work
 
 ## Next steps
 
-Ready to explore Lyon beyond the cafes? Check out the [Lyon food guide](/france/lyon-food-guide/) to know where to actually eat, or look into [France's long-stay visa](/france/france-long-stay-visa/) if you're thinking longer than 3 months. For more on finding a home base in France, head to the [France hub](/france/).
+Ready to explore Lyon beyond the cafes? Check out the [Lyon food guide](/france/lyon-food-guide/) to know where to actually eat, or look into [France's long-stay visa](/france/france-long-stay-visa/) if you're thinking longer than 3 months. For more on finding a home base in France, head to the [France hub](/pillars/france/).

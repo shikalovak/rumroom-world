@@ -134,4 +134,4 @@ The trains are reliable, the trains are affordable, and once you're out of Paris
 
 ---
 
-**Planning a multi-city France trip?** Start with the [France travel guide](/france/), check train schedules on SNCF, book accommodation on [Booking.com](https://www.booking.com/searchresults.html?ss=France) ahead of time, and grab a [Wise card](https://wise.com/invite/irhc/kseniias372) before you go so you're not hit by currency exchange markups at every stop. If you're heading from outside Europe, pack an [Airalo eSIM](https://airalo.tpm.li/4rMthhOs) so you're not hunting for WiFi the moment you arrive.
+**Planning a multi-city France trip?** Start with the [France travel guide](/pillars/france/), check train schedules on SNCF, book accommodation on [Booking.com](https://www.booking.com/searchresults.html?ss=France) ahead of time, and grab a [Wise card](https://wise.com/invite/irhc/kseniias372) before you go so you're not hit by currency exchange markups at every stop. If you're heading from outside Europe, pack an [Airalo eSIM](https://airalo.tpm.li/4rMthhOs) so you're not hunting for WiFi the moment you arrive.

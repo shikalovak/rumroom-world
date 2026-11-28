@@ -133,7 +133,7 @@ Guesthouse: $400–800
 Apartment: $800–1,500
 Villa with pool: $1,500–2,000+
 
-**Practical advice:** Book your first week online for peace of mind. Then, after you arrive and get a feel for which area actually suits you, look for a place in person. You can often save money and avoid committing to the wrong area. [Detailed guide to where to live in Bali](/bali/where-to-live/)
+**Practical advice:** Book your first week online for peace of mind. Then, after you arrive and get a feel for which area actually suits you, look for a place in person. You can often save money and avoid committing to the wrong area. [Detailed guide to where to live in Bali](/bali/where-to-stay/)
 
 ---
 
@@ -179,13 +179,13 @@ For longer stays, consider an **eSIM** (like Airalo) for data, or get a local SI
 The biggest first-timer mistake is treating Bali like a European city break — three days, four spots a day, done. That's a good way to leave with sore feet and little real feel for the place. Here's a reasonable way to plan it depending on your time:
 
 🏝 **3 days in Bali** — the essentials sampler
-South coast only (Canggu + Pererenan beaches), one Uluwatu sunset, a beginner surf lesson, and one slow morning at a cafe. Skip Ubud — it's hard to do justice in 3 days. → [Read the full 3-day Bali itinerary](/bali/itinerary-3-days/)
+South coast only (Canggu + Pererenan beaches), one Uluwatu sunset, a beginner surf lesson, and one slow morning at a cafe. Skip Ubud — it's hard to do justice in 3 days.
 
 🌴 **7 days in Bali** — first taste of variety
-Add 2 nights in Ubud for rice terraces, a temple visit, and one waterfall. Keep the rest on the south coast. → [Read the full 7-day Bali itinerary](/bali/itinerary-7-days/)
+Add 2 nights in Ubud for rice terraces, a temple visit, and one waterfall. Keep the rest on the south coast. → [Read the full 7-day Bali itinerary](/bali/7-day-itinerary/)
 
 🌺 **14 days in Bali** — actually feeling the island
-Rotate through 3 neighborhoods (Canggu/Pererenan, Ubud, Uluwatu — or swap Uluwatu for Nusa Penida). Mix beach time with one jungle retreat day, one inland village, and some slower mornings. Don't over-schedule. → [Read the full 14-day Bali itinerary](/bali/itinerary-14-days/)
+Rotate through 3 neighborhoods (Canggu/Pererenan, Ubud, Uluwatu — or swap Uluwatu for Nusa Penida). Mix beach time with one jungle retreat day, one inland village, and some slower mornings. Don't over-schedule.
 
 **Real talk:** Bali isn't a marathon. It's about *feeling* the place, not checking boxes. Roads take longer than you think, and one temple visit can easily be a half-day thing. Do less, absorb more.
 
